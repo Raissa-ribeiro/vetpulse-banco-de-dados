@@ -5,5 +5,4 @@ O modelo do VetPulse foi construído em etapas: definição do minimundo, levant
 
 Os principais pontos fortes do modelo são a integridade garantida por chaves primárias e estrangeiras, a rastreabilidade completa do atendimento (do agendamento até a cobrança), o controle de estoque por lote e validade e as restrições que asseguram a qualidade dos dados. Como tipos, chaves e restrições já estão definidos, o modelo pode ser convertido diretamente em tabelas num SGBD relacional, como o MySQL.
 
-## Reflexão
-[Cole aqui a sua reflexão.]
+
